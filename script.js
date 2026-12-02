@@ -1,5 +1,4 @@
 // Quiz questions array
-
 const quizQuestions = [
   { question: "Who was the first person to walk on the Moon?", answer: "Neil Armstrong" },
   { question: "What is the largest ocean on Earth?", answer: "Pacific Ocean" },
