@@ -7,6 +7,7 @@ const quizQuestions = [
   { question: "What does “HTML” stand for?", answer: "HyperText Markup Language" }
 ];
 
+
 // Function to run the quiz
 function runQuiz() {  
   let score = 0; // Initialize score
