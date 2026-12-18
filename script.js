@@ -3,8 +3,7 @@ const quizQuestions = [
   { question: "Who was the first person to walk on the Moon?", answer: "Neil Armstrong" },
   { question: "What is the largest ocean on Earth?", answer: "Pacific Ocean" },
   { question: "What is 9 + 8?", answer: "17" },
-  { question: "What is th
-    e smallest prime number?", answer: "2" },
+  { question: "What is the smallest prime number?", answer: "2" },
   { question: "What does “HTML” stand for?", answer: "HyperText Markup Language" }
 ];
 
